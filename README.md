@@ -19,10 +19,10 @@ This project demonstrates how to create an automatic and manual image slideshow 
 - JavaScript (Vanilla JS)
 
 ---
+Image-Slider-Project/
+│
+├─ imageslider.html      # Main HTML file for the image slider
+├─ imageslider.css       # CSS file for styling the slider
+├─ README.md            # Project documentation
 
-## 📸 Preview
-(Add a screenshot of your project here)
 
----
-
-## 📂 Project Structure
